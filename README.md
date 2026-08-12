@@ -41,14 +41,14 @@ of the *Data Analysis* course (Spring Semester). Materials include:
 
 ## 🗺️ Curriculum Map
 
-| # | Topic | File |
-|---|-------|------|
-| 19 | Interval Estimations — Part 1 | `seminars/seminar-19-interval-estimation.R` |
-| 20 | Interval Estimations — Part 2 | `seminars/seminar-20-interval-estimation-advanced.R` |
-| 20 | ANOVA | `seminars/seminar-20-anova.R` |
-| 21 | *(дополнить тему)* | `seminars/seminar-21.R` |
-| 22 | *(дополнить тему)* | `seminars/seminar-22.R` |
-| 25 | *(дополнить тему)* | `seminars/seminar-25.R` |
+| # | Topic |
+|---|-------|
+| 19 | Interval Estimations — Part 1 |
+| 20 | Interval Estimations — Part 2 |
+| 20 | ANOVA |
+| 21 | Hypothesis testing - Part 1 mean |
+| 22 | Hypothesis testing - Part 2 variance|
+| 25 | Hypothesis testing - Part 3 proportion |
 
 ---
 
