@@ -1,0 +1,48 @@
+#quest1
+(15.84-16)/(0.4/4)
+qnorm(0.9)
+
+#quest 2
+(3.07-3)/(0.4/8)
+qnorm(0.95)
+pnorm(1.4, lower.tail = FALSE)
+
+#quest 3
+0.078/(0.201/sqrt(76))
+2*pnorm(3.38, lower.tail = FALSE)
+2*(1-pnorm(3.38))
+
+#quest 4
+library(BSDA)
+x<-c(6.1, 9.2, 11.5, 8.6, 12.1, 3.9, 8.4, 10.1, 9.4, 8.9)
+z.test(x, y = NULL, alternative = "less", mu=10, sigma.x=sd(x))
+sd(x)
+mean(x)
+(8.82-10)/(2.4/sqrt(10))
+pnorm(-1.5547)
+pnorm(-1.5547, lower.tail = TRUE)
+
+#quest 5
+x<-c(21.4, 19.7, 19.7, 20.6, 20.8, 20.1, 19.7, 20.3, 20.9)
+z.test(x, alternative = "two.sided", mu=20, sigma.x=sd(x))
+(mean(x)-20)/(sd(x)/sqrt(9))
+qnorm(1-0.05/2)
+2*pnorm(1.74,lower.tail = FALSE)
+
+#quest 6
+(41.3-50)/(12.2/sqrt(20))
+pnorm(-3.189, lower.tail = TRUE)
+
+#quest 7
+(48.2-50)/(3/3)
+pnorm(-1.8, lower.tail = TRUE)
+
+#quest 8
+(2.4-3)/(1.8/10)
+pnorm(-3.33, lower.tail = TRUE)
+
+#quest 9
+(4.27-4)/(1.32/sqrt(1562))
+2*pnorm(8.084,lower.tail=FALSE)
+qnorm(1-0.01/2)
+
